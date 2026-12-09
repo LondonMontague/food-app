@@ -4,19 +4,15 @@ body {
   text-align: center;
 }
 
-hl {
+h1 {
   color: darkgreen;
 }
 
 
-body {
-  margin: 0;
-  background-color: beige;
-  text-align: center;
-}
+
 
 img {
-  width: 400px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 600px;
   height: auto;
 }
