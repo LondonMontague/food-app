@@ -11,8 +11,8 @@ h1 {
 .welcome-container img{
   display: block;
   width: 100%;
-  height: 200vh;
-  object-fit: cover;
+  height: 100vh;
+  
 }
 .enter-button {
   position: absolute;
