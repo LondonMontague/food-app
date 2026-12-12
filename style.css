@@ -35,7 +35,7 @@ h1 {
 .map-button{
   position: absolute;
   top: 10%;
-  left: 5%;
+  left: 20%;
   transform: = translate(-50%,-50%);
   width: 1%;
   height:1%;
