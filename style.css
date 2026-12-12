@@ -10,9 +10,8 @@ h1 {
 
 .welcome-container img{
   position: relative;
-  display: block;
-  width: 100%;
-  height: 50vh;
+  width: 50%;
+  height: 100vh;
   
 }
 .enter-button {
@@ -27,3 +26,8 @@ h1 {
   cursor: pointer;
 }
 
+.store-container img{
+  position: relative;
+  width: 50%;
+  height: 100vh;
+}
